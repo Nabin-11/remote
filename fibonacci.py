@@ -1,7 +1,7 @@
 print("*"*10)
  #fibonacci series
 
-number = input("Enter a number")
+number = input("Enter the number of Terms:")
 n = int(number)
 a=0
 b=1
